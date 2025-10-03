@@ -1,0 +1,20 @@
+{
+  "name": "javascrip",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "exercise-01": "node exercises/01-exercise.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/empalacios03-lab/02-10-2025-introduccion-javascrip.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/empalacios03-lab/02-10-2025-introduccion-javascrip/issues"
+  },
+  "homepage": "https://github.com/empalacios03-lab/02-10-2025-introduccion-javascrip#readme"
+}
