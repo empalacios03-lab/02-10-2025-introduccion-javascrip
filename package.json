@@ -23,7 +23,12 @@
     "exercise-17": "node exercises/17exercise.js",
     "exercise-18": "node exercises/18exercise.js",
     "exercise-19": "node exercises/19exercise.js",
-    "exercise-20": "node exercises/20exercise.js"
+    "exercise-20": "node exercises/20exercise.js",
+    "exercise-21": "node exercises/21exercise.js",
+    "exercise-22": "node exercises/22exercise.js",
+    "exercise-23": "node exercises/23exercise.js",
+    "exercise-24": "node exercises/24exercise.js",
+    "exercise-25": "node exercises/25exercise.js"
 
   },
   "repository": {
