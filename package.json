@@ -4,7 +4,13 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "exercise-01": "node exercises/01-exercise.js"
+    "exercise-01": "node exercises/01exercise.js",
+    "exercise-02": "node exercises/02exercise.js",
+    "exercise-03": "node exercises/03exercise.js",
+    "exercise-04": "node exercises/04exercise.js",
+    "exercise-05": "node exercises/05exercise.js",
+    "exercise-06": "node exercises/06exercise.js"
+
   },
   "repository": {
     "type": "git",
